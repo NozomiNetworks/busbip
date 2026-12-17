@@ -1,6 +1,6 @@
 # busbip
 
-[![CI](https://github.com/nozominetworks/secres-busbip/actions/workflows/ci.yml/badge.svg)](https://github.com/nozominetworks/secres-busbip/actions/workflows/ci.yml)
+[![CI](https://github.com/nozominetworks/busbip/actions/workflows/ci.yml/badge.svg)](https://github.com/nozominetworks/busbip/actions/workflows/ci.yml)
 
 BusBip is a Go library for emulating USB devices with a shared handler model across two backends:
 
